@@ -2,8 +2,6 @@
 
 This repository contains the Jupyter notebooks accompanying the book [Introduction to Integer Programming and Applications with Julia](https://intro-ilp-julia.github.io/book/).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21169568.svg)](https://doi.org/10.5281/zenodo.21169568)
-
 ## How to cite the book
 
 This repository is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
@@ -26,8 +24,8 @@ Provided you properly credit the authors. If you use this book, please cite it a
       Chaves, Ant{\\^o}nio Augusto
     },
     year = {2026},
-    doi = {https://doi.org/10.5281/zenodo.21166419},
-    url = {https://github.com/Luiz-Lorena/intro-ilp-with-julia}
+    doi = {https://doi.org/10.5281/zenodo.21227210},
+    url = {https://intro-ilp-julia.github.io/book/}
   }
 ```
 
@@ -38,8 +36,8 @@ Because this repository includes `Project.toml` and `Manifest.toml` files, you c
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Luiz-Lorena/intro-ilp-with-julia-notebooks.git
-cd intro-ilp-with-julia-notebooks
+git clone https://github.com/intro-ilp-julia/notebooks.git
+cd notebooks
 ```
 
 ### 2. Instantiate the environment
